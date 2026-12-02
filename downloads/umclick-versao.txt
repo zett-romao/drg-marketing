@@ -1,5 +1,5 @@
-versao=0.5.6
-sha256=5af02e7986a305d3f34972dd4f88f429a00b0f7ba1dca6042c99dec872e959f7
-tamanho=1519616
-notas=aviso de atualização no app (atualiza com um clique, conferindo o arquivo); caixa Iniciar com o Windows; não cai mais 5 min antes de a sessão da nuvem vencer
-data=2026-12-02T10:50:11.333Z
+versao=0.5.7
+sha256=70d379c20a07b2fb6679d9bb9e0aefa9753c0865bb83cd3c23164ffb03716ef9
+tamanho=1520128
+notas=Janela de PIN que ficava aberta sozinha agora fecha quando a tela que pediu o destravamento é fechada
+data=2026-12-02T11:26:35.211Z
