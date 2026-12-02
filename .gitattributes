@@ -6,3 +6,6 @@
 
 # .bat é do Windows: CRLF sempre.
 *.bat text eol=crlf
+
+# Lido pelo aviso de atualização do DRG-UmClick (sha256=...): com CRLF o resumo ganharia um \r e nunca bateria.
+downloads/*.txt text eol=lf
