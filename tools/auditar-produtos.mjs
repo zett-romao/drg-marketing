@@ -14,7 +14,7 @@
 //   2. Pastas do disco — pega o app que ainda nem tem repo.
 // Só o disco não bastava: o Atende24h NASCEU NO MACBOOK, então uma auditoria rodando no
 // PC não veria pasta nenhuma e diria "em dia" — justamente o que ela existe para evitar.
-import { readFileSync, existsSync, readdirSync, statSync } from 'node:fs';
+import { readFileSync, existsSync, readdirSync, statSync, lstatSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { join, resolve, delimiter } from 'node:path';
 import { homedir } from 'node:os';
@@ -47,6 +47,7 @@ const APELIDOS = {
   'dr_global_git': 'kronos',   // pasta do Kronos no PC
   'drg-sistema': 'kronos',     // nome do repo do Kronos no GitHub
   'drg-sindico': 'sindia',     // o produto se chama Sind.ia
+  'drg-flowcontrol': 'flow-control',  // 02/12/2026: pasta sem hífen, card criado em 27/11 como "flow-control"
   'drg-rently (antigo - nao usar)': 'rently_antigo'   // pasta aposentada no Drive
 };
 
@@ -114,7 +115,12 @@ for (const raiz of RAIZES) {
     try {
       const git = join(raiz, nome, '.git');
       if (existsSync(git) && statSync(git).isFile()) continue;
-      if (!readdirSync(join(raiz, nome)).length) continue;
+      const dentro = readdirSync(join(raiz, nome));
+      if (!dentro.length) continue;
+      /* 🧹 02/12/2026: sobra de worktree removida que guardou SÓ atalhos (ex. DRG-Guard-wt-autorizar,
+         com apenas o link node_modules → DRG-Guard). Sem .git e só com links, não é app.
+         Não apagar a pasta por automação: remover a junção do jeito errado leva o node_modules real junto. */
+      if (!existsSync(git) && dentro.every(f => lstatSync(join(raiz, nome, f)).isSymbolicLink())) continue;
     } catch { continue; }
     vistas.add(nome.toLowerCase());
     pastas.push(nome);
