@@ -1,5 +1,5 @@
 versao=0.5.6
-sha256=0c6a74dc99914f51d03188ad84ff10a0fb6be1dc3096018c35a9848f8dcaa43d
-tamanho=1518080
+sha256=cdaefa389550b742b4c5960d7866d4d25112ca2433f8968c81423c97c9099746
+tamanho=1519104
 notas=aviso de atualização no app (atualiza com um clique, conferindo o arquivo); caixa Iniciar com o Windows; não cai mais 5 min antes de a sessão da nuvem vencer
-data=2026-12-02T10:39:48.405Z
+data=2026-12-02T10:42:21.605Z
