@@ -189,7 +189,7 @@
       "cta": "Criar conta grátis",
       "h1": "Todo o RH da sua empresa <em>num sistema só</em>.",
       "sub": "Do ponto à rescisão — com folha, escalas, benefícios, eSocial e a contabilidade pronta para o contador. Tudo com trilha LGPD carimbada em blockchain.",
-      "mini": "Apuração automática · Regras da CLT embutidas · Dados isolados por empresa",
+      "mini": "Para qualquer ramo: comércio, serviços, indústria, saúde, alimentação e facilities · Regras da CLT embutidas · Dados isolados por empresa",
       "doresT": "Fechar o RH na mão consome seu mês",
       "dores": [
         "Fechar a folha planilha por planilha, todo mês",
@@ -236,6 +236,16 @@
           "i": "📄",
           "h": "Holerite & rescisão",
           "p": "Holerite com assinatura do colaborador e rescisão que fecha a folha sozinha."
+        },
+        {
+          "i": "🏢",
+          "h": "Para qualquer ramo",
+          "p": "Você escolhe o ramo e o Kronos fala a sua língua: locais ou postos, setores, cargos com CBO e funções da convenção já sugeridos."
+        },
+        {
+          "i": "🧮",
+          "h": "Para escritórios contábeis",
+          "p": "Kronos Contábil: honorários e cobrança, calendário de obrigações, tarefas, portal do cliente e escrituração — com o DP dos clientes ao lado."
         }
       ],
       "comoL": "Você configura a empresa uma vez. O dia a dia é a batida alimentando a folha.",
